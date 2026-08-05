@@ -1,0 +1,8 @@
+{
+	"messages": [
+		{
+			"role": "user",
+			"content": "Your previous response encountered an error. Please generate your answer again, ensuring you adhere strictly to all of the instructions.\n\n"
+		}
+	]
+}

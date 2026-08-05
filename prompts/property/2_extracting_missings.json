@@ -1,0 +1,8 @@
+{
+	"messages": [
+		{
+			"role": "user",
+			"content": "There is a possibility that the JSON output you extracted is missing some {PROPERTY_NAMES} data that does not appear in the current JSON. Extract ONLY missing {PROPERTY_NAMES} data following the initial instructions.\n\nIf no missing {PROPERTY_NAMES} data is found, return an empty list: []\n\nRemember: Do NOT re-extract previously extracted data.\n\n"
+		}
+	]
+}

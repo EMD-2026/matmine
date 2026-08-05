@@ -1,0 +1,38 @@
+# Per-user configuration for pipeline.py.
+# Loaded from ./pipeline.toml when present, or from an explicit --config PATH.
+# Precedence: CLI flags / environment variables > this file > built-in defaults.
+
+reasoning_mode = "medium"           # harmony header: low | medium | high
+prompt_dir = "prompts"
+db_path = "~/materials/mining.db"
+elsevier_api_key = ""  # or export ELSEVIER_API_KEY
+
+# batching / token knobs (defaults in llm_batch.py)
+# context_window = 131072
+# max_prompt_tokens = 65536
+# max_output_tokens = 32768
+# prefill_token_budget = 262144
+# max_retries = 2
+
+# stage knobs
+# max_fulltext_tokens = 65536    # fulltext_builder
+# max_fill_rounds = 2            # dataset_builder
+# verdict_max_tokens = 32768     # dataset_builder / screening
+# max_rows = 1000                # sql_store
+# sql_retries = 2                # sql_store
+# plan_retries = 2               # retrieval
+# max_results = 10               # retrieval
+# max_scan_per_source = 200      # retrieval
+# search_page_size = 25          # retrieval
+# download_concurrency = 8       # retrieval
+
+[llm]
+model = "openai/gpt-oss-120b"          # or export LLM_MODEL
+api_base = "http://localhost:1990/v1"  # or export LLM_API_BASE
+api_key = "noki"                    # or export LLM_API_KEY
+temperature = 1.0
+timeout = 3600.0
+
+[planner]
+temperature = 1.0
+timeout = 600.0
