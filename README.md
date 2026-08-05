@@ -1,2 +1,2 @@
-# mining_agent_v1
+# matmine
 Mining agent for material properties
